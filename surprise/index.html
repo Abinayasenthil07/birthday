@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en
+">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="login-box">
+
+    <h1>Welcome💛</h1>
+
+    <img src="https://i.pinimg.com/236x/60/9f/39/609f392284fd9e5d787ee190ca1bbc40.jpg" class="puppy">
+
+    <p>Enter your beautiful name</p>
+
+    <input type="text" id="username" placeholder="Your Name">
+    <input type="password"  id="password" placeholder="Enter Secret Code">
+      
+       
+         <button onclick="login()">Continue✨</button>
+
+</div>
+
+<script>
+function login(){
+
+    const name = document.getElementById("username").value.trim();
+    const password = document.getElementById("password").value;
+
+    if(name === ""){
+        alert("Please enter your Cute name 🩵");
+        return;
+    }
+
+    if(password !== "2026"){
+        alert("Wrong Secret Code! ❌");
+        return;
+    }
+
+    localStorage.setItem("username", name);
+    window.location.href = "welcome.html";
+}
+</script>
+
+</body>
+</html>
